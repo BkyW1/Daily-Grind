@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DGrecipes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='recipestyle.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Recipes</h1>
+        <nav class="button-group">
+            <a href="/" class="btn">Home</a>
+            <a href="/gallery" class="btn">Gallery</a>
+            <a href="/upload" class="btn">Share Your Find</a>
+        </nav>
+    </header>
+
+    <main class="recipe-container">
+
+        <section id="hot-chocolate" class="recipe-section">
+            <h2 class="section-title">Hot Chocolate</h2>
+            <article class="recipe-card">
+                <h3>Classic Cafe Hot Chocolate</h3>
+                <p class="recipe-description">Rich, creamy, and topped with a mountain of whipped cream.</p>
+                <div class="recipe-details">
+                    <div class="ingredients">
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>1 cup whole milk</li>
+                            <li>2 tbsp dark cocoa powder</li>
+                            <li>1 tbsp sugar</li>
+                            <li>Chocolate shavings (for topping)</li>
+                        </ul>
+                    </div>
+                    <div class="instructions">
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Heat milk in a small saucepan over medium heat until warm.</li>
+                            <li>Whisk in cocoa powder and sugar until completely dissolved.</li>
+                            <li>Bring to a gentle simmer (don't boil!).</li>
+                            <li>Pour into a mug and top with fresh whipped cream.</li>
+                        </ol>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="sweet-treats" class="recipe-section">
+            <h2 class="section-title">Sweet Treats</h2>
+            <article class="recipe-card">
+                <h3>Cafe-Style Basque Cheesecake</h3>
+                <p class="recipe-description">A beautifully caramelized, crustless cheesecake with a rich, creamy center.</p>
+                <div class="recipe-details">
+                    <div class="ingredients">
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>500g cream cheese (softened)</li>
+                            <li>3/4 cup sugar</li>
+                            <li>3 large eggs</li>
+                            <li>1 cup heavy cream</li>
+                            <li>1 tbsp flour</li>
+                        </ul>
+                    </div>
+                    <div class="instructions">
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Preheat your oven to 200°C and line a cake pan with parchment paper.</li>
+                            <li>Beat the cream cheese and sugar together until completely smooth.</li>
+                            <li>Incorporate eggs one at a time, then mix in heavy cream and flour.</li>
+                            <li>Pour into the pan and bake for 50 minutes until the top is deeply browned.</li>
+                        </ol>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+</body>
+</html>

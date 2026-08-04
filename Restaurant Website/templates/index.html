@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DGhome</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='indexstyle.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>The Daily Grind</h1>
+        <p class="tagline">The best daily cafe finds</p>
+
+        <nav class="button-group">
+            <a href="/gallery" class="btn">Daily Photos</a>
+            <a href="/upload" class="btn">Share Your Finds!</a>
+            <a href="/recipes" class="btn">Daily Recipes</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="image-grid">
+            <div class="grid-item">
+                <img src="{{ url_for('static', filename='homeimages/cake.jpg') }}" alt="cake">
+            </div>
+            <div class="grid-item">
+                <img src="{{ url_for('static', filename='homeimages/pancake.jpg') }}" alt="pancakes">
+            </div>
+            <div class="grid-item">
+                <img src="{{ url_for('static', filename='homeimages/meat.jpg') }}" alt="meat dish">
+            </div>
+            <div class="grid-item">
+                <img src="{{ url_for('static', filename='homeimages/marioburger.jpg') }}" alt="mario burger">
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #2b4c4f;
+    font-family: 'verdana', Tahoma, Geneva, Verdana, sans-serif;
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding-bottom: 50px;
+}
+
+header {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;   
+    text-align: center;    
+    width: 100%;           
+    padding: 40px 20px 20px 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #cfd8dc;
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-family: Verdana, sans-serif;
+    text-align: center;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #b0bec5;
+    margin-bottom: 25px;
+    font-family: Verdana, sans-serif;
+    text-align: center;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px; 
+    width: 100%;
+}
+
+.btn {
+    color: #b0bec5;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 2px solid #78909c; 
+    border-radius: 6px;       
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    font-family: Verdana, sans-serif;
+}
+
+.btn:hover {
+    background-color: #78909c;
+    color: #2b4c4f;
+}
+
+.form-container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.upload-form {
+    background-color: #1e3537;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    color: #cfd8dc;
+    font-size: 1.1rem;
+    font-family: Verdana, sans-serif;
+}
+
+.form-group input[type="text"] {
+    padding: 12px;
+    border-radius: 6px;
+    border: 2px solid #78909c;
+    background-color: #2b4c4f;
+    color: #e0e0e0;
+    font-size: 1rem;
+}
+
+.form-group input[type="file"] {
+    color: #b0bec5;
+    padding: 5px 0;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: transparent;
+    color: #b0bec5;
+    border: 2px solid #78909c;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-family: Verdana, sans-serif;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #78909c;
+    color: #2b4c4f;
+}
+
+/* Styling for the new category dropdown */
+.form-group select {
+    padding: 12px;
+    border-radius: 6px;
+    border: 2px solid #78909c;
+    background-color: #2b4c4f;
+    color: #e0e0e0;
+    font-size: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    outline: none;
+    cursor: pointer;
+}
+
+/* Photo Preview Box styling */
+.preview-box {
+    width: 100%;
+    min-height: 150px;
+    border: 2px dashed #78909c;
+    border-radius: 8px;
+    margin: 15px 0 25px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #2b4c4f;
+}
+
+#preview-text {
+    color: #b0bec5;
+    font-style: italic;
+    font-size: 0.95rem;
+}
+
+#image-preview {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    display: block;
+}

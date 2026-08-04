@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DGupload</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='uploadstyle.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Share Your Find</h1>
+        <p class="tagline">Spotted an amazing dish at a local cafe? Upload it here!</p>
+        <nav class="button-group">
+            <a href="/" class="btn">Home</a>
+            <a href="/gallery" class="btn">Daily Photos</a>
+        </nav>
+    </header>
+
+    <main class="form-container">
+        <form class="upload-form" action="/upload" method="POST" enctype="multipart/form-data">
+            
+            <div class="form-group">
+                <label for="food-name">What did you eat/drink?</label>
+                <input type="text" id="food-name" name="food-name" placeholder="e.g., Iced Matcha Latte" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cafe-name">Cafe Name & Location</label>
+                <input type="text" id="cafe-name" name="cafe-name" placeholder="e.g., The Daily Grind Cafe" required>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Which recipe matches this item best?</label>
+                <select id="category" name="category" required>
+                    <option value="">-- Select a Category --</option>
+                    <option value="hot-chocolate">Hot Chocolate Recipes</option>
+                    <option value="sweet-treats">Cheesecake / Sweet Treats</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="food-image" class="file-label">Choose a Photo</label>
+                <input type="file" id="food-image" name="food-image" accept="image/*" required>
+            </div>
+
+            <div class="preview-box">
+                <p id="preview-text">No photo selected yet</p>
+                <img id="image-preview" src="" alt="Image Preview" style="display: none;">
+            </div>
+
+            <button type="submit" class="submit-btn">Post to Gallery</button>
+        </form>
+    </main>
+
+    <script>
+        const fileInput = document.getElementById('food-image');
+        const previewImage = document.getElementById('image-preview');
+        const previewText = document.getElementById('preview-text');
+
+        fileInput.addEventListener('change', function() {
+            const file = this.files[0];
+            if (file) {
+                const reader = new FileReader();
+                previewText.style.display = "none";
+                previewImage.style.display = "block";
+                
+                reader.addEventListener('load', function() {
+                    previewImage.setAttribute('src', this.result);
+                });
+                reader.readAsDataURL(file);
+            } else {
+                previewText.style.display = "block";
+                previewImage.style.display = "none";
+                previewImage.setAttribute('src', '');
+            }
+        });
+    </script>
+
+</body>
+</html>

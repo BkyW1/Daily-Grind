@@ -1,0 +1,133 @@
+/* 1. Global & Body Layout */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* This enables the beautiful smooth glide when arriving from the gallery page */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #2b4c4f; /* Matches your slate-teal aesthetic */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding-bottom: 80px;
+}
+
+/* 2. Header Styles */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    padding: 40px 20px 20px 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #cfd8dc;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #b0bec5;
+    margin-bottom: 25px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.btn {
+    color: #b0bec5;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 2px solid #78909c;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #78909c;
+    color: #2b4c4f;
+}
+
+/* 3. Recipe Layout Containers */
+.recipe-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.recipe-section {
+    margin-top: 50px;
+    /* Keeps scrolling from landing right on top of the text */
+    scroll-margin-top: 40px; 
+}
+
+.section-title {
+    font-size: 2rem;
+    color: rgb(188, 188, 188);
+    font-family: Verdana, sans-serif;
+    border-bottom: 2px solid #78909c;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+/* 4. Recipe Card Design */
+.recipe-card {
+    background-color: #1e3537; /* Same dark teal accent from gallery cards */
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.recipe-card h3 {
+    font-size: 1.6rem;
+    color: rgb(188, 188, 188);
+    margin-bottom: 10px;
+}
+
+.recipe-description {
+    color: rgb(188, 188, 188);
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+/* 5. Responsive Grid for Details (Ingredients vs Instructions) */
+.recipe-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.ingredients h4, .instructions h4 {
+    color: rgb(188, 188, 188);
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* List Styling Layouts */
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+    color: rgb(188, 188, 188);
+}
